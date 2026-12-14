@@ -14,9 +14,13 @@ CodeKids is a self-initiated portfolio concept for a parent or guardian comparin
 - Trial form default, validation-error and local-success states.
 - No backend, account, payment, enrollment or real booking.
 
+## Tools and data
+
+The school, courses, prices, reviews and every other detail are fictional. The design was created in Figma with Claude, and the concept, content and design decisions are my own.
+
 ## Source and evidence boundaries
 
-The visual direction comes from Figma frame `Page 1 / 1:2`, inspected on 7 November 2026. Fredoka, Nunito, exact source colors, radii and major dimensions are recorded in [tokens.md](docs/tokens.md). Public implementation imagery is CSS-built because source photography redistribution rights were not verified. Claims and prices that could be read as production evidence are omitted or reframed.
+The visual direction comes from Figma frame `Page 1 / 1:2`, inspected on 7 November 2026. Fredoka, Nunito, exact source colors, radii and major dimensions are recorded in [tokens.md](docs/tokens.md). The photographs in the Figma design and the Behance case study are AI-generated with Figma image tools and show no real children. The public prototype uses CSS-built imagery instead, so no photographs are included in this repository. Claims and prices that could be read as production evidence are omitted or reframed.
 
 The form never transmits data. Submitting it only changes the current page to a local confirmation state.
 

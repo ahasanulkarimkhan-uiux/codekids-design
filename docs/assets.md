@@ -1,6 +1,6 @@
 # CodeKids asset rights record
 
-The executable page adds no source photography. Figma image-fill redistribution rights were not verified, so the public prototype uses HTML and CSS educational illustrations.
+The executable page adds no photography. The photographs in the Figma design and the Behance case study are AI-generated with Figma image tools and show no real children. They are not copied into this repository, so the public prototype uses HTML and CSS educational illustrations.
 
 | Repository asset | Status | Use |
 | --- | --- | --- |
